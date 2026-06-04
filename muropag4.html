@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reseñas - Restaurante</title>
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css">
+<style>
+    body {
+        background-color: #d673c6d2;
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+    }
+
+    /* Navbar */
+    .navbar-nav .nav-link.active {
+        font-weight: bold;
+    }
+
+    .hero-img {
+        width: 100%;
+        max-height: 400px;
+        object-fit: cover;
+    }
+
+    h1, h2 {
+        text-align: center;
+        color: #fff;
+        margin: 20px 0;
+    }
+
+    .review-button img {
+        width: 120px;
+        transition: transform 0.3s ease;
+        cursor: pointer;
+        display: block;
+        margin: 20px auto;
+    }
+
+    .review-button img:hover {
+        transform: scale(1.1);
+    }
+
+    /* Grid de reseñas */
+    .reviews-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+        padding: 20px;
+        max-width: 1200px;
+        margin: auto;
+    }
+
+    .review-card {
+        background-color: #fff;
+        border-radius: 10px;
+        padding: 15px;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+        transition: transform 0.3s ease;
+    }
+
+    .review-card:hover {
+        transform: translateY(-5px);
+    }
+
+    .review-card h4 {
+        margin-bottom: 10px;
+        color: #4a2fa0;
+    }
+
+    .review-card ul {
+        padding-left: 20px;
+    }
+
+    /* Formulario de reseña */
+    .review-form {
+        max-width: 700px;
+        margin: 40px auto;
+        background-color: #fff;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 6px 10px rgba(0,0,0,0.2);
+    }
+
+    .review-form h3 {
+        text-align: center;
+        color: #4a2fa0;
+        margin-bottom: 20px;
+    }
+
+    .review-form input, .review-form textarea {
+        width: 100%;
+        padding: 10px;
+        margin-bottom: 15px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        font-size: 16px;
+    }
+
+    .review-form button {
+        background-color: #4a2fa0;
+        color: white;
+        border: none;
+        padding: 12px 20px;
+        font-size: 18px;
+        border-radius: 8px;
+        cursor: pointer;
+        width: 100%;
+        transition: background-color 0.3s ease;
+    }
+
+    .review-form button:hover {
+        background-color: #6e44c0;
+    }
+
+    /* Estrellas */
+    .stars {
+        display: flex;
+        justify-content: flex-start;
+        margin-bottom: 15px;
+    }
+
+    .star {
+        font-size: 25px;
+        color: #ccc;
+        cursor: pointer;
+        margin-right: 5px;
+        transition: color 0.2s;
+    }
+
+    .star.selected {
+        color: gold;
+    }
+
+    footer {
+        background-color: #4a2fa0;
+        color: white;
+        text-align: center;
+        padding: 20px 0;
+        margin-top: 30px;
+    }
+
+    .footer-nav a {
+        color: white;
+        margin: 0 10px;
+        text-decoration: none;
+    }
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <a class="navbar-brand" href="index.html">INICIO</a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarMenu">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarMenu">
+        <ul class="navbar-nav mr-auto">
+            <li class="nav-item"><a class="nav-link" href="muropag1.html">PLATILLOS</a></li>
+            <li class="nav-item"><a class="nav-link" href="muropag2.html">POSTRES</a></li>
+            <li class="nav-item active"><a class="nav-link" href="muropag3.html">BEBIDAS</a></li>
+            <li class="nav-item"><a class="nav-link" href="muropag4.html">RESENAS</a></li>
+            <li class="nav-item"><a class="nav-link" href="pedidos.html">PEDIDOS</a></li>
+            <li class="nav-item"><a class="nav-link" href="Extra.html">INFOGRAFIA</a></li>
+        </ul>
+        <form class="form-inline">
+            <input class="form-control mr-sm-2" type="search" placeholder="Buscar">
+            <button class="btn btn-outline-light" type="submit">BUSCAR</button>
+        </form>
+    </div>
+  </nav>
+
+<!-- Hero Image -->
+<section>
+    <img src="imagenescomida/collage2.jpg" alt="Collage de Reseñas" class="hero-img">
+    <h1>RESEÑAS</h1>
+</section>
+
+<!-- Botón de dejar reseña -->
+<div class="review-button">
+    <a href="#formulario-reseña">
+        <img src="imagenescomida/reseña.png" alt="Deja tu reseña">
+    </a>
+</div>
+
+<!-- Grid de reseñas existentes -->
+<h2>Algunas reseñas de nuestros clientes</h2>
+<section id="reviews" class="reviews-grid">
+    <!-- Reseñas originales -->
+    <div class="review-card">
+        <h4>Elsa Pato</h4>
+        <ul><li>Fui el fin de semana con mi familia y la verdad quedé encantada. Los tacos al pastor estaban súper bien sazonados y las tortillas se sentían recién hechas. El ambiente es muy acogedor y el servicio fue rápido. Sin duda regresaría.</li></ul>
+    </div>
+    <div class="review-card">
+        <h4>El Marano</h4>
+        <ul><li>El lugar está bonito, pero lo que realmente destaca es la comida. Pedí enchiladas verdes y estaban deliciosas, con el balance perfecto entre picante y sabor. El mesero fue muy amable y atento en todo momento.</li></ul>
+    </div>
+    <div class="review-card">
+        <h4>Benito Camelo</h4>
+        <ul><li>Me gustó mucho la decoración, muy tradicional mexicana. Probé los chiles rellenos y estaban increíbles. Lo único es que tardaron un poco en traer la comida, pero valió la pena la espera.</li></ul>
+    </div>
+    <div class="review-card">
+        <h4>Competencia del Frente</h4>
+        <ul><li>He pasado varias veces por este restaurante de enfrente y decidí darle una oportunidad, pero sinceramente no me convenció. La comida está aceptable, pero le falta ese sabor auténtico que uno espera de la comida mexicana. Además, el servicio fue lento y algo desorganizado, especialmente cuando hay más gente.</li></ul>
+    </div>
+    <div class="review-card">
+        <h4>El Buzz</h4>
+        <ul><li>Buen lugar para ir con amigos. Pedimos varias cosas para compartir: guacamole, quesadillas y tacos, y todo estaba muy rico. Además, las aguas frescas estaban súper refrescantes. Muy recomendado.</li></ul>
+    </div>
+    <div class="review-card">
+        <h4>Rodri27311</h4>
+        <ul><li>Honestamente, uno de los mejores restaurantes de comida mexicana que he probado. Las porciones son generosas y los precios justos. El personal es muy amable y siempre están pendientes de que no te falte nada.</li></ul>
+    </div>
+    <div class="review-card">
+        <h4>Armando Bronca</h4>
+        <ul><li>Muy buena calidad, se nota el esfuerzo y el buen trabajo. Lo volvería a comprar sin duda.</li></ul>
+    </div>
+    <div class="review-card">
+        <h4>Helga Pataki</h4>
+        <ul><li>Me gustó bastante, cumple con lo que promete. Solo le faltan pequeños detalles para ser perfecto.</li></ul>
+    </div>
+    <div class="review-card">
+        <h4>Dolores Fuertes</h4>
+        <ul><li>Excelente experiencia, todo estuvo muy bien presentado y con gran sabor/resultado.</li></ul>
+    </div>
+    <div class="review-card">
+        <h4>Elmer Curio</h4>
+        <ul><li>Buen producto, relación calidad-precio justa. Lo recomiendo para quien quiera algo confiable.</li></ul>
+    </div>
+    <div class="review-card">
+        <h4>Alma Marcela</h4>
+        <ul><li>Superó mis expectativas, definitivamente vale la pena.</li></ul>
+    </div>
+    <div class="review-card">
+        <h4>Esteban Dido</h4>
+        <ul><li>Está bien, pero creo que podría mejorar en algunos aspectos. Aun así, es aceptable.</li></ul>
+    </div>
+</section>
+
+<!-- Formulario para dejar nueva reseña -->
+<section id="formulario-reseña" class="review-form">
+    <h3>Deja tu reseña</h3>
+    <div class="stars">
+        <span class="star" data-value="1">&#9733;</span>
+        <span class="star" data-value="2">&#9733;</span>
+        <span class="star" data-value="3">&#9733;</span>
+        <span class="star" data-value="4">&#9733;</span>
+        <span class="star" data-value="5">&#9733;</span>
+    </div>
+    <input type="text" id="name" placeholder="Tu nombre" required>
+    <textarea id="comment" rows="4" placeholder="Tu comentario" required></textarea>
+    <button onclick="addReview()">Enviar reseña</button>
+</section>
+
+<script>
+    // Manejo de estrellas
+    const stars = document.querySelectorAll('.star');
+    let rating = 0;
+    stars.forEach(star => {
+        star.addEventListener('click', () => {
+            rating = star.getAttribute('data-value');
+            stars.forEach(s => s.classList.remove('selected'));
+            for(let i=0; i<rating; i++){
+                stars[i].classList.add('selected');
+            }
+        });
+    });
+
+    // Añadir reseña dinámica
+    function addReview() {
+        const name = document.getElementById('name').value.trim();
+        const comment = document.getElementById('comment').value.trim();
+        if(name && comment && rating > 0){
+            const reviewsGrid = document.getElementById('reviews');
+            const newCard = document.createElement('div');
+            newCard.classList.add('review-card');
+            newCard.innerHTML = `<h4>${name} - ${'★'.repeat(rating)}</h4><ul><li>${comment}</li></ul>`;
+            reviewsGrid.appendChild(newCard);
+            // Reset form
+            document.getElementById('name').value = '';
+            document.getElementById('comment').value = '';
+            rating = 0;
+            stars.forEach(s => s.classList.remove('selected'));
+            alert('¡Gracias por tu reseña!');
+        } else {
+            alert('Por favor completa todos los campos y selecciona una calificación.');
+        }
+    }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nosotros - Restaurante</title>
+
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css">
+
+<style>
+
+html, body{
+    height:100%;
+}
+
+body{
+    background-color: #f5e6ff;
+    font-family: Arial, Helvetica, sans-serif;
+    margin:0;
+    padding:0;
+
+    display:flex;
+    flex-direction:column;
+}
+
+/* CONTENIDO */
+.main-content{
+    flex:1;
+}
+
+/* CUADRO PRINCIPAL */
+.contenedor-principal{
+    width:95%;
+    max-width:1200px;
+    margin:30px auto;
+    background:white;
+    border-radius:20px;
+    padding-bottom:30px;
+    box-shadow:0px 5px 20px rgba(0,0,0,0.2);
+    overflow:hidden;
+}
+
+/* NAVBAR */
+.navbar{
+    box-shadow:0px 3px 10px rgba(0,0,0,0.3);
+}
+
+.navbar-nav .nav-link.active{
+    font-weight:bold;
+}
+
+/* BANNER */
+.hero-img{
+    width:100%;
+    height:400px;
+    object-fit:cover;
+}
+
+/* FOTO CIRCULAR */
+.foto-perfil{
+    text-align:center;
+    margin-top:-100px;
+    position:relative;
+    z-index:2;
+}
+
+.foto-perfil img{
+    width:220px;
+    height:220px;
+    object-fit:cover;
+    border-radius:50%;
+    border:8px solid white;
+    box-shadow:0px 5px 15px rgba(0,0,0,0.3);
+}
+
+/* TITULOS */
+h1,h2{
+    text-align:center;
+    margin:30px 0;
+    color:#4a2fa0;
+    font-weight:bold;
+}
+
+/* SECCIONES */
+.info-section{
+    background-color:#f8f8f8;
+    margin:30px auto;
+    padding:30px;
+    border-radius:15px;
+    width:90%;
+    box-shadow:0px 5px 15px rgba(0,0,0,0.15);
+}
+
+.info-section p{
+    text-align:justify;
+    line-height:1.8;
+    font-size:18px;
+}
+
+/* VIDEO */
+.video-section{
+    text-align:center;
+    margin:40px 0;
+}
+
+.video-section video{
+    width:90%;
+    max-width:900px;
+    border-radius:15px;
+    box-shadow:0px 5px 15px rgba(0,0,0,0.3);
+}
+
+/* CURIOSIDADES */
+.cards-container{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap:20px;
+    width:90%;
+    margin:auto;
+}
+
+.card-info{
+    background-color:white;
+    border-radius:15px;
+    padding:20px;
+    text-align:center;
+    box-shadow:0px 5px 15px rgba(0,0,0,0.2);
+    transition:0.3s;
+}
+
+.card-info:hover{
+    transform:translateY(-5px);
+}
+
+.card-info h3{
+    color:#4a2fa0;
+    margin-bottom:15px;
+}
+
+/* PROMOCIONES */
+.promo{
+    background-color:#fff3cd;
+    border-left:8px solid orange;
+    padding:20px;
+    margin:20px auto;
+    width:90%;
+    border-radius:10px;
+    font-size:18px;
+}
+
+/* FOOTER */
+footer{
+    background:#4a2fa0;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+footer a{
+    color:white;
+    margin:10px;
+    text-decoration:none;
+}
+
+footer a:hover{
+    color:yellow;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+  <a class="navbar-brand" href="index.html">INICIO</a>
+
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarMenu">
+      <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <div class="collapse navbar-collapse" id="navbarMenu">
+
+      <ul class="navbar-nav mr-auto">
+          <li class="nav-item"><a class="nav-link" href="muropag1.html">PLATILLOS</a></li>
+          <li class="nav-item"><a class="nav-link" href="muropag2.html">POSTRES</a></li>
+          <li class="nav-item active"><a class="nav-link" href="muropag3.html">BEBIDAS</a></li>
+          <li class="nav-item"><a class="nav-link" href="muropag4.html">RESENAS</a></li>
+          <li class="nav-item"><a class="nav-link" href="pedidos.html">PEDIDOS</a></li>
+          <li class="nav-item"><a class="nav-link" href="Extra.html">INFOGRAFIA</a></li>
+      </ul>
+
+      <form class="form-inline">
+          <input class="form-control mr-sm-2" type="search" placeholder="Buscar">
+          <button class="btn btn-outline-light" type="submit">BUSCAR</button>
+      </form>
+
+  </div>
+</nav>
+
+<div class="main-content">
+
+<div class="contenedor-principal">
+
+<!-- BANNER -->
+<img src="imagenescomida/collage2.jpg" class="hero-img">
+
+<!-- FOTO CIRCULAR -->
+<div class="foto-perfil">
+    <img src="imagenes/perfil.jpg" alt="Dueños del restaurante">
+</div>
+
+<h1>NUESTRA HISTORIA</h1>
+
+<!-- HISTORIA -->
+<div class="info-section">
+
+<p>
+El restaurante “EL AY WEY” nació en el año 2020 con la idea de compartir la auténtica comida mexicana 
+en un ambiente familiar y alegre. Todo comenzó como un pequeño negocio familiar donde se preparaban 
+recetas tradicionales transmitidas de generación en generación. Gracias al sabor casero, la calidad 
+de nuestros ingredientes y la dedicación de nuestro equipo, poco a poco nos convertimos en uno de 
+los lugares favoritos para disfrutar tacos, pozole, chilaquiles y muchas más especialidades mexicanas.
+</p>
+
+</div>
+
+<!-- VIDEO -->
+<h2>CONOCE A LOS DUEÑOS</h2>
+
+<div class="video-section">
+
+<video controls autoplay muted loop>
+
+<source src="pelea.mp4" type="video/mp4">
+
+Tu navegador no soporta video HTML5.
+
+</video>
+
+</div>
+
+<!-- FILOSOFIA -->
+<h2>NUESTRA FILOSOFÍA</h2>
+
+<div class="info-section">
+
+<p>
+Nuestra filosofía es brindar una experiencia llena de sabor, tradición y felicidad. Creemos que la 
+comida mexicana une a las familias y amigos, por eso buscamos ofrecer platillos preparados con amor, 
+ingredientes frescos y excelente atención. Queremos que cada cliente se sienta como en casa mientras 
+disfruta de nuestros alimentos y bebidas.
+</p>
+
+</div>
+
+<!-- CURIOSIDADES -->
+<h2>CURIOSIDADES</h2>
+
+<div class="cards-container">
+
+<div class="card-info">
+
+<h3>🌮 Más vendido</h3>
+
+<p>
+Los tacos al pastor son el platillo más pedido del restaurante.
+</p>
+
+</div>
+
+<div class="card-info">
+
+<h3>🥤 Bebida favorita</h3>
+
+<p>
+El agua de jamaica es la bebida favorita de nuestros clientes.
+</p>
+
+</div>
+
+<div class="card-info">
+
+<h3>🍰 Postre estrella</h3>
+
+<p>
+Las fresas con crema son el postre más popular.
+</p>
+
+</div>
+
+<div class="card-info">
+
+<h3>👨‍🍳 Cocina tradicional</h3>
+
+<p>
+Muchas recetas son originales de la familia fundadora.
+</p>
+
+</div>
+
+</div>
+
+<!-- PROMOCIONES -->
+<h2>PROMOCIONES</h2>
+
+<div class="promo">
+🌮 Todos los martes: 2x1 en tacos al pastor después de las 5:00 PM.
+</div>
+
+<div class="promo">
+🥤 En la compra de cualquier platillo grande llévate un agua fresca gratis.
+</div>
+
+<div class="promo">
+🍰 Viernes de postres: 20% de descuento en todos los postres.
+</div>
+
+</div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+
+<p>© 2026 Restaurante EL AY WEY | Todos los derechos reservados</p>
+
+<a href="#">Facebook</a>
+<a href="#">Instagram</a>
+<a href="#">TikTok</a>
+
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.4.1.slim.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"></script>
+
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js"></script>
+
+</body>
+</html>

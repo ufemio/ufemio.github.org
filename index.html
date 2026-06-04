@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Principal</title>
+
+    <link rel="stylesheet"
+        href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css">
+
+    <style>
+        body {
+            background-color: #cfe471;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .navbar {
+            box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        .banner {
+            width: 100%;
+            height: 450px;
+            object-fit: cover;
+        }
+
+        h1,
+        h2,
+        h3 {
+            text-align: center;
+            margin: 30px 0;
+            font-weight: bold;
+            color: #222;
+        }
+
+        .contenedor {
+            width: 90%;
+            margin: auto;
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+
+        .card-comida {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+            transition: 0.3s;
+            text-align: center;
+        }
+
+        .card-comida:hover {
+            transform: scale(1.03);
+        }
+
+        .card-comida img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .card-comida a {
+            display: block;
+            padding: 15px;
+            text-decoration: none;
+            color: #007bff;
+            font-weight: bold;
+        }
+
+        .ofertas-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-bottom: 50px;
+        }
+
+        .oferta {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .oferta img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .oferta-contenido {
+            padding: 20px;
+        }
+
+        .oferta-contenido h4 {
+            text-align: center;
+            margin-bottom: 15px;
+            color: #d62828;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        .redes {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin: 40px 0;
+        }
+
+        .redes img {
+            width: 90px;
+            transition: 0.3s;
+        }
+
+        .redes img:hover {
+            transform: scale(1.1);
+        }
+
+        footer {
+            background: #007bff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        footer a {
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        footer a:hover {
+            color: yellow;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+
+        <a class="navbar-brand" href="index.html">INICIO</a>
+
+        <button class="navbar-toggler" type="button" data-toggle="collapse"
+            data-target="#navbarTogglerDemo02">
+
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarTogglerDemo02">
+
+            <ul class="navbar-nav mr-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="muropag1.html">PLATILLOS</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="muropag2.html">POSTRES</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="muropag3.html">BEBIDAS</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="muropag4.html">RESEÑAS</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="pedidos.html">PEDIDOS</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="Extra.html">INFOGRAFIA</a>
+                </li>
+
+            </ul>
+        </div>
+    </nav>
+
+    <!-- IMAGEN PRINCIPAL -->
+
+    <img src="imagenescomida/collage2.jpg" class="banner">
+
+    <h1>EL AY WEY</h1>
+
+    <div class="contenedor">
+
+        <!-- PLATILLOS -->
+
+        <div class="menu-grid">
+
+            <div class="card-comida">
+                <img src="imagenescomida/tamales.jpeg">
+                <a href="https://youtu.be/0YnY0CHeyxE?si=PX0SqLOSBZZ-sDlN">TAMALES</a>
+            </div>
+
+            <div class="card-comida">
+                <img src="imagenescomida/chilaquiles.jpeg">
+                <a href="https://youtu.be/7e0StFnoBpY?si=ByQrFJMByYVDxvSi">CHILAQUILES</a>
+            </div>
+
+            <div class="card-comida">
+                <img src="imagenescomida/pozole.jpeg">
+                <a href="https://youtu.be/5WnlOQpWWDI?si=4EMPTplbN0Y9Wdln">POZOLE</a>
+            </div>
+
+            <div class="card-comida">
+                <img src="imagenescomida/quesadillas.jpeg">
+                <a href="https://youtu.be/2_Aqm0TRFs4?si=RPa7XgoyORgqQS4R">QUESADILLAS</a>
+            </div>
+
+        </div>
+
+        <!-- OFERTAS -->
+
+        <h2>OFERTAS</h2>
+
+        <div class="ofertas-grid">
+
+            <div class="oferta">
+                <img src="imagenescomida/tacos al pastor.jpeg">
+
+                <div class="oferta-contenido">
+                    <h4>TACOS AL PASTOR</h4>
+
+                    <ul>
+                        <li>100$ / 4 tacos</li>
+                        <li>120$ / 4 tacos + agua</li>
+                        <li>130$ / 5 tacos + refresco</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="oferta">
+                <img src="imagenescomida/milanesa.jpeg">
+
+                <div class="oferta-contenido">
+                    <h4>MILANESA</h4>
+
+                    <ul>
+                        <li>70$ / milanesa acompañada</li>
+                        <li>40$ / refrescos</li>
+                        <li>30$ / aguas</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="oferta">
+                <img src="imagenescomida/huevos rancheros.jpg">
+
+                <div class="oferta-contenido">
+                    <h4>HUEVOS RANCHEROS</h4>
+
+                    <ul>
+                        <li>150$ / con chilaquiles</li>
+                        <li>100$ / sin acompañar</li>
+                        <li>30$ / aguas</li>
+                        <li>40$ / refrescos</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- AGUAS -->
+
+        <h2>AGUAS FRESCAS</h2>
+
+        <div class="menu-grid">
+
+            <div class="card-comida">
+                <img src="imagenescomida/agua de jamaica.jpg">
+                <a>JAMAICA</a>
+            </div>
+
+            <div class="card-comida">
+                <img src="imagenes/horchata.jpg">
+                <a>HORCHATA</a>
+            </div>
+
+            <div class="card-comida">
+                <img src="imagenescomida/limon.jpg">
+                <a>LIMÓN</a>
+            </div>
+
+            <div class="card-comida">
+                <img src="imagenescomida/agua de naranja.jpg">
+                <a>NARANJA</a>
+            </div>
+
+        </div>
+
+        <!-- REDES -->
+
+        <h3>REDES SOCIALES</h3>
+
+        <div class="redes">
+
+            <a href="https://www.facebook.com/?locale=es_LA">
+                <img src="imagenescomida/facebook.jpg">
+            </a>
+
+            <a href="https://www.instagram.com/">
+                <img src="imagenescomida/insta3.png">
+            </a>
+
+            <a href="https://www.youtube.com/?app=desktop&hl=es">
+                <img src="imagenescomida/you tube.png">
+            </a>
+
+            <a href="https://www.whatsapp.com/?lang=es">
+                <img src="imagenescomida/whatsapp.png">
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <a href="index.html">INICIO</a>
+        <a href="muropag1.html">PLATILLOS</a>
+        <a href="muropag2.html">POSTRES</a>
+        <a href="muropag3.html">BEBIDAS</a>
+        <a href="muropag4.html">RESEÑAS</a>
+        <a href="pedidos.html">PEDIDOS</a>
+
+    </footer>
+
+    <!-- SCRIPTS -->
+
+    <script src="https://code.jquery.com/jquery-3.4.1.slim.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"></script>
+
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js"></script>
+
+</body>
+</html>

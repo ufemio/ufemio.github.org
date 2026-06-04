@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bebidas - Restaurante</title>
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css">
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #9781e6;
+        margin: 0;
+        padding: 0;
+    }
+
+    .navbar-nav .nav-link.active {
+        font-weight: bold;
+    }
+
+    h1, h2 {
+        color: #fff;
+        margin: 20px 0;
+    }
+
+    .bebidas-section {
+        padding: 30px 10px;
+    }
+
+    .bebidas-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 20px;
+        justify-items: center;
+        margin-bottom: 30px;
+    }
+
+    .bebida-card {
+        background-color: #fff;
+        border-radius: 10px;
+        width: 220px;
+        padding: 15px;
+        text-align: center;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+        transition: transform 0.3s ease;
+    }
+
+    .bebida-card:hover {
+        transform: translateY(-5px);
+    }
+
+    .bebida-card img {
+        width: 100%;
+        height: 150px;
+        object-fit: cover;
+        border-radius: 8px;
+    }
+
+    .bebida-card h3 {
+        margin: 10px 0 5px;
+    }
+
+    .bebida-card p {
+        margin: 5px 0;
+    }
+
+    .precio {
+        font-weight: bold;
+        color: #4a2fa0;
+    }
+
+    .video-section {
+        text-align: center;
+        padding: 30px 10px;
+    }
+
+    .video-section video {
+        width: 95%;
+        max-width: 1200px;
+        height: auto;
+        border-radius: 10px;
+    }
+
+    footer {
+        background-color: #4a2fa0;
+        color: white;
+        padding: 20px 0;
+        text-align: center;
+    }
+
+    .hero-img {
+        width: 100%;
+        max-height: 400px;
+        object-fit: cover;
+    }
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <a class="navbar-brand" href="index.html">INICIO</a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarMenu">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarMenu">
+        <ul class="navbar-nav mr-auto">
+            <li class="nav-item"><a class="nav-link" href="muropag1.html">PLATILLOS</a></li>
+            <li class="nav-item"><a class="nav-link" href="muropag2.html">POSTRES</a></li>
+            <li class="nav-item active"><a class="nav-link" href="muropag3.html">BEBIDAS</a></li>
+            <li class="nav-item"><a class="nav-link" href="muropag4.html">RESENAS</a></li>
+            <li class="nav-item"><a class="nav-link" href="pedidos.html">PEDIDOS</a></li>
+            <li class="nav-item"><a class="nav-link" href="Extra.html">INFOGRAFIA</a></li>
+        </ul>
+        <form class="form-inline">
+            <input class="form-control mr-sm-2" type="search" placeholder="Buscar">
+            <button class="btn btn-outline-light" type="submit">BUSCAR</button>
+        </form>
+    </div>
+  </nav>
+
+<!-- Hero -->
+<section class="hero">
+    <img src="imagenescomida/collage2.jpg" alt="Collage de bebidas" class="hero-img">
+    <h1 class="text-center">BEBIDAS</h1>
+</section>
+
+<!-- Aguas Frescas -->
+<section class="bebidas-section">
+    <h2 class="text-center">AGUAS FRESCAS</h2>
+    <div class="bebidas-grid">
+        <div class="bebida-card">
+            <img src="imagenescomida/agua de limon.jpg" alt="Agua de Limón">
+            <h3>Agua de Limón</h3>
+            <p>Refrescante agua con jugo de limón natural y un toque de azúcar.</p>
+            <p class="precio">$30</p>
+        </div>
+        <div class="bebida-card">
+            <img src="imagenescomida/agua de jamaica2.jpg" alt="Agua de Jamaica">
+            <h3>Agua de Jamaica</h3>
+            <p>Bebida tradicional hecha de flores de jamaica, dulce y ácida.</p>
+            <p class="precio">$30</p>
+        </div>
+        <div class="bebida-card">
+            <img src="imagenescomida/tamarindo2.jpg" alt="Agua de Tamarindo">
+            <h3>Agua de Tamarindo</h3>
+            <p>Bebida dulce con toque ácido de tamarindo natural.</p>
+            <p class="precio">$30</p>
+        </div>
+        <div class="bebida-card">
+            <img src="imagenescomida/agua de piña.jpg" alt="Agua de Piña">
+            <h3>Agua de Piña</h3>
+            <p>Deliciosa bebida tropical con jugo de piña natural.</p>
+            <p class="precio">$30</p>
+        </div>
+        <div class="bebida-card">
+            <img src="imagenescomida/arroz7.jpg" alt="Agua de Arroz">
+            <h3>Agua de Arroz</h3>
+            <p>Agua de arroz con canela y azúcar, tradicional mexicana.</p>
+            <p class="precio">$30</p>
+        </div>
+        <div class="bebida-card">
+            <img src="imagenescomida/agua de naranja.jpg" alt="Agua de Naranja">
+            <h3>Agua de Naranja</h3>
+            <p>Bebida fresca y natural con jugo de naranja recién exprimido.</p>
+            <p class="precio">$30</p>
+        </div>
+        <div class="bebida-card">
+            <img src="imagenes/agua de fresa.jpg" alt="Agua de Fresa">
+            <h3>Agua de Fresa</h3>
+            <p>Agua fresca con fresas naturales y un toque de azúcar.</p>
+            <p class="precio">$30</p>
+        </div>
+        <div class="bebida-card">
+            <img src="imagenescomida/agua de pepino.jpg" alt="Agua de Pepino">
+            <h3>Agua de Pepino</h3>
+            <p>Refrescante agua con pepino y limón.</p>
+            <p class="precio">$30</p>
+        </div>
+        <!-- Nuevas aguas -->
+        <div class="bebida-card">
+            <img src="imagenes/agua de mango.jpg" alt="Agua de Mango">
+            <h3>Agua de Mango</h3>
+            <p>Agua fresca con jugo de mango natural y azúcar al gusto.</p>
+            <p class="precio">$30</p>
+        </div>
+        <div class="bebida-card">
+            <img src="imagenes/agua de guayaba.jpg" alt="Agua de Guayaba">
+            <h3>Agua de Guayaba</h3>
+            <p>Bebida dulce y frutal con pulpa de guayaba fresca.</p>
+            <p class="precio">$30</p>
+        </div>
+    </div>
+</section>
+
+<!-- Video en medio -->
+<section class="video-section">
+    <h2>Preparación Destacada</h2>
+    <video controls autoplay muted loop>
+        <source src="mojito.mp4" type="video/mp4">
+        <p>Tu navegador no soporta video HTML5.</p>
+    </video>
+</section>
+
+<!-- Bebidas Alcohólicas -->
+<section class="bebidas-section">
+    <h2 class="text-center">BEBIDAS ALCOHÓLICAS</h2>
+    <div class="bebidas-grid">
+        <div class="bebida-card">
+            <img src="imagenescomida/margarita.jpg" alt="Margarita">
+            <h3>Margarita</h3>
+            <p>Tequila, licor de naranja, jugo de limón fresco y sal.</p>
+            <p class="precio">$90</p>
+        </div>
+        <div class="bebida-card">
+            <img src="imagenescomida/paloma.png" alt="Paloma">
+            <h3>Paloma</h3>
+            <p>Tequila, refresco de toronja, jugo de limón fresco y sal.</p>
+            <p class="precio">$85</p>
+        </div>
+        <div class="bebida-card">
+            <img src="imagenescomida/cantarito2.jpg" alt="Cantarito">
+            <h3>Cantarito</h3>
+            <p>Tequila, jugos de naranja, toronja y limón, sal y chile en polvo.</p>
+            <p class="precio">$95</p>
+        </div>
+        <div class="bebida-card">
+            <img src="imagenescomida/charronegro.jpg" alt="Charro Negro">
+            <h3>Charro Negro</h3>
+            <p>Tequila con refresco de cola, jugo de limón y hielo.</p>
+            <p class="precio">$80</p>
+        </div>
+        <div class="bebida-card">
+            <img src="imagenescomida/tequila sundrise.jpg" alt="Tequila Sunrise">
+            <h3>Tequila Sunrise</h3>
+            <p>Tequila, jugo de naranja, granadina y hielo.</p>
+            <p class="precio">$90</p>
+        </div>
+        <div class="bebida-card">
+            <img src="imagenescomida/michelada.jpg" alt="Michelada">
+            <h3>Michelada</h3>
+            <p>Cerveza, jugo de limón, salsa inglesa y picante, sal y hielo.</p>
+            <p class="precio">$70</p>
+        </div>
+        <div class="bebida-card">
+            <img src="imagenescomida/chelada.jpg" alt="Chelada">
+            <h3>Chelada</h3>
+            <p>Cerveza clara, jugo de limón, sal y hielo.</p>
+            <p class="precio">$65</p>
+        </div>
+        <div class="bebida-card">
+            <img src="imagenescomida/mescalita.jpg" alt="Mezcalita">
+            <h3>Mezcalita</h3>
+            <p>Mezcal, jugo de limón, azúcar o jarabe simple, sal y hielo.</p>
+            <p class="precio">$95</p>
+        </div>
+        <div class="bebida-card">
+            <img src="imagenescomida/vampiro.jpg" alt="Vampiro">
+            <h3>Vampiro</h3>
+            <p>Tequila, sangrita, refresco de toronja, jugo de limón, sal y chile.</p>
+            <p class="precio">$100</p>
+        </div>
+        <!-- Nuevas alcohólicas -->
+        <div class="bebida-card">
+            <img src="imagenes/mojito.jpg" alt="Mojito">
+            <h3>Mojito</h3>
+            <p>Ron, menta fresca, azúcar, limón y soda.</p>
+            <p class="precio">$95</p>
+        </div>
+        <div class="bebida-card">
+            <img src="imagenes/caipirinha.jpg" alt="Caipirinha">
+            <h3>Caipirinha</h3>
+            <p>Cachaça, lima, azúcar y hielo.</p>
+            <p class="precio">$90</p>
+        </div>
+        <div class="bebida-card">
+            <img src="imagenes/pina colada.jpg" alt="Piña Colada">
+            <h3>Piña Colada</h3>
+            <p>Ron, crema de coco, jugo de piña y hielo.</p>
+            <p class="precio">$100</p>
+        </div>
+        <div class="bebida-card">
+            <img src="imagenes/long island.jpg" alt="Long Island">
+            <h3>Long Island</h3>
+            <p>Vodka, ron, tequila, gin, triple sec, limón y cola.</p>
+            <p class="precio">$120</p>
+        </div>
+        <div class="bebida-card">
+            <img src="imagenes/martini.jpg" alt="Martini">
+            <h3>Martini</h3>
+            <p>Gin, vermouth seco, hielo y aceituna.</p>
+            <p class="precio">$110</p>
+        </div>
+        <div class="bebida-card">
+            <img src="imagenes/daiquiri.jpg" alt="Daiquiri">
+            <h3>Daiquiri</h3>
+            <p>Ron, jugo de limón y jarabe de azúcar, servido con hielo.</p>
+            <p class="precio">$105</p>
+        </div>
+    </div>
+</section>
+
+<script src="https://code.jquery.com/jquery-3.4.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js"></script>
+</body>
+</html>
